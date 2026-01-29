@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S. Ramarajulu | AI Engineer & Solutions Architect</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#00D4FF',
+                        secondary: '#7C3AED',
+                        dark: '#0F172A',
+                        darker: '#020617',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        code { font-family: 'JetBrains Mono', monospace; }
+        .gradient-text {
+            background: linear-gradient(135deg, #00D4FF 0%, #7C3AED 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .card-glow {
+            box-shadow: 0 0 40px rgba(0, 212, 255, 0.1);
+        }
+        .card-glow:hover {
+            box-shadow: 0 0 60px rgba(0, 212, 255, 0.2);
+        }
+        .timeline-line {
+            background: linear-gradient(180deg, #00D4FF 0%, #7C3AED 100%);
+        }
+    </style>
+</head>
+<body class="bg-darker text-gray-100 min-h-screen">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-darker/80 backdrop-blur-lg border-b border-gray-800">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold gradient-text">SR</a>
+            <div class="hidden md:flex gap-8 text-sm">
+                <a href="#about" class="hover:text-primary transition">About</a>
+                <a href="#experience" class="hover:text-primary transition">Experience</a>
+                <a href="#skills" class="hover:text-primary transition">Skills</a>
+                <a href="#contact" class="hover:text-primary transition">Contact</a>
+            </div>
+            <a href="https://x.com/bedok77" target="_blank" class="text-gray-400 hover:text-primary transition">
+                <i class="fa-brands fa-x-twitter text-xl"></i>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center justify-center pt-20 px-6">
+        <div class="max-w-4xl text-center">
+            <p class="text-primary font-mono text-sm mb-4 tracking-wider">HELLO, I'M</p>
+            <h1 class="text-5xl md:text-7xl font-bold mb-6">
+                S. <span class="gradient-text">Ramarajulu</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-400 mb-8">
+                AI Engineer, Software Developer & Solutions Architect
+            </p>
+            <p class="text-gray-500 max-w-2xl mx-auto mb-12 leading-relaxed">
+                20+ years of experience building intelligent systems. Specializing in computer vision, 
+                edge AI, and IoT solutions. Currently leading R&D for livestock logistics AI at SENTINL/AnimalEyeQ.
+            </p>
+            <div class="flex gap-4 justify-center flex-wrap">
+                <a href="#contact" class="bg-primary text-dark px-8 py-3 rounded-lg font-semibold hover:bg-primary/80 transition">
+                    Get in Touch
+                </a>
+                <a href="#experience" class="border border-gray-700 px-8 py-3 rounded-lg hover:border-primary hover:text-primary transition">
+                    View Experience
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center">About <span class="gradient-text">Me</span></h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <p class="text-gray-400 leading-relaxed mb-6">
+                        I'm an experienced software developer and solutions architect with a passion for 
+                        AI and computer vision. My journey spans over two decades, from research at A*Star 
+                        to leading R&D teams building cutting-edge livestock monitoring systems.
+                    </p>
+                    <p class="text-gray-400 leading-relaxed mb-6">
+                        I hold a patent for video motion monitoring technology and have successfully delivered 
+                        AI solutions for organizations including Singapore's Ministry of Home Affairs, NEC, 
+                        and major farms in Australia & USA.
+                    </p>
+                    <div class="flex items-center gap-4 mt-8">
+                        <div class="bg-dark p-4 rounded-lg card-glow">
+                            <p class="text-3xl font-bold gradient-text">20+</p>
+                            <p class="text-gray-500 text-sm">Years Experience</p>
+                        </div>
+                        <div class="bg-dark p-4 rounded-lg card-glow">
+                            <p class="text-3xl font-bold gradient-text">1</p>
+                            <p class="text-gray-500 text-sm">Patent</p>
+                        </div>
+                        <div class="bg-dark p-4 rounded-lg card-glow">
+                            <p class="text-3xl font-bold gradient-text">AWS</p>
+                            <p class="text-gray-500 text-sm">Certified</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-dark p-8 rounded-2xl card-glow">
+                    <h3 class="text-lg font-semibold mb-4 text-primary">
+                        <i class="fa-solid fa-certificate mr-2"></i>Patent
+                    </h3>
+                    <p class="text-gray-300 font-medium mb-2">Method, apparatus, and system for monitoring motion in video stream</p>
+                    <p class="text-gray-500 text-sm font-mono">WO2023013328A1</p>
+                    <p class="text-gray-400 text-sm mt-4">
+                        Innovative approach to reducing processing power for video monitoring by utilizing 
+                        both CPU and GPU based algorithms.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-24 px-6 bg-dark/50">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center">Technical <span class="gradient-text">Skills</span></h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-darker p-6 rounded-xl card-glow">
+                    <i class="fa-solid fa-code text-primary text-2xl mb-4"></i>
+                    <h3 class="font-semibold mb-3">Languages</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-dark px-3 py-1 rounded-full text-sm text-gray-300">Python</span>
+                        <span class="bg-dark px-3 py-1 rounded-full text-sm text-gray-300">Angular</span>
+                        <span class="bg-dark px-3 py-1 rounded-full text-sm text-gray-300">Java</span>
+                        <span class="bg-dark px-3 py-1 rounded-full text-sm text-gray-300">C++</span>
+                    </div>
+                </div>
+                <div class="bg-darker p-6 rounded-xl card-glow">
+                    <i class="fa-solid fa-brain text-primary text-2xl mb-4"></i>
+                    <h3 class="font-semibold mb-3">AI & Vision</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-dark px-3 py-1 rounded-full text-sm text-gray-300">Computer Vision</span>
+                        <span class="bg-dark px-3 py-1 rounded-full text-sm text-gray-300">Deep Learning</span>
+                        <span class="bg-dark px-3 py-1 rounded-full text-sm text-gray-300">Nvidia Jetson</span>
+                    </div>
+                </div>
+                <div class="bg-darker p-6 rounded-xl card-glow">
+                    <i class="fa-solid fa-microchip text-primary text-2xl mb-4"></i>
+                    <h3 class="font-semibold mb-3">Edge & IoT</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-dark px-3 py-1 rounded-full text-sm text-gray-300">Edge Computing</span>
+                        <span class="bg-dark px-3 py-1 rounded-full text-sm text-gray-300">IoT</span>
+                        <span class="bg-dark px-3 py-1 rounded-full text-sm text-gray-300">Deepstream</span>
+                    </div>
+                </div>
+                <div class="bg-darker p-6 rounded-xl card-glow">
+                    <i class="fa-brands fa-aws text-primary text-2xl mb-4"></i>
+                    <h3 class="font-semibold mb-3">Cloud</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-dark px-3 py-1 rounded-full text-sm text-gray-300">AWS Certified</span>
+                        <span class="bg-dark px-3 py-1 rounded-full text-sm text-gray-300">Solutions Architect</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-24 px-6">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center">Work <span class="gradient-text">Experience</span></h2>
+            <div class="relative">
+                <!-- Timeline line -->
+                <div class="absolute left-0 md:left-1/2 transform md:-translate-x-1/2 w-1 h-full timeline-line rounded-full"></div>
+                
+                <!-- Experience Items -->
+                <div class="space-y-12">
+                    <!-- Item 1 -->
+                    <div class="relative flex flex-col md:flex-row md:items-center">
+                        <div class="md:w-1/2 md:pr-12 md:text-right mb-4 md:mb-0">
+                            <span class="text-primary font-mono text-sm">Dec 2021 - Present</span>
+                        </div>
+                        <div class="absolute left-0 md:left-1/2 transform -translate-x-1/2 w-4 h-4 bg-primary rounded-full border-4 border-darker"></div>
+                        <div class="md:w-1/2 md:pl-12 pl-8">
+                            <div class="bg-dark p-6 rounded-xl card-glow">
+                                <h3 class="font-bold text-lg">Head of Research & Development</h3>
+                                <p class="text-primary text-sm mb-3">SENTINL / AnimalEyeQ</p>
+                                <ul class="text-gray-400 text-sm space-y-2">
+                                    <li>• Leading R&D in computer vision & thermal vision for livestock</li>
+                                    <li>• Built edge AI solutions using Nvidia Jetson + Deepstream</li>
+                                    <li>• Collaborations with Smithfields, STF, Hormel (USA/Australia)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="relative flex flex-col md:flex-row md:items-center">
+                        <div class="md:w-1/2 md:pr-12 md:text-right order-1 md:order-none pl-8 md:pl-0">
+                            <div class="bg-dark p-6 rounded-xl card-glow">
+                                <h3 class="font-bold text-lg">Senior Solutions Engineer</h3>
+                                <p class="text-primary text-sm mb-3">NEC Corporation</p>
+                                <ul class="text-gray-400 text-sm space-y-2">
+                                    <li>• Published patent on video processing optimization</li>
+                                    <li>• Led POCs with MHA Singapore (Human Behaviour Analysis)</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="absolute left-0 md:left-1/2 transform -translate-x-1/2 w-4 h-4 bg-secondary rounded-full border-4 border-darker"></div>
+                        <div class="md:w-1/2 md:pl-12 mb-4 md:mb-0">
+                            <span class="text-secondary font-mono text-sm">May 2017 - Nov 2021</span>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="relative flex flex-col md:flex-row md:items-center">
+                        <div class="md:w-1/2 md:pr-12 md:text-right mb-4 md:mb-0">
+                            <span class="text-primary font-mono text-sm">Jan 2015 - May 2017</span>
+                        </div>
+                        <div class="absolute left-0 md:left-1/2 transform -translate-x-1/2 w-4 h-4 bg-primary rounded-full border-4 border-darker"></div>
+                        <div class="md:w-1/2 md:pl-12 pl-8">
+                            <div class="bg-dark p-6 rounded-xl card-glow">
+                                <h3 class="font-bold text-lg">Software Developer</h3>
+                                <p class="text-primary text-sm mb-3">1Wellnest Pte Ltd</p>
+                                <ul class="text-gray-400 text-sm space-y-2">
+                                    <li>• Led FHIR-based Clinical Management System development</li>
+                                    <li>• Delivered backend replacement 2 months ahead of schedule</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div class="relative flex flex-col md:flex-row md:items-center">
+                        <div class="md:w-1/2 md:pr-12 md:text-right order-1 md:order-none pl-8 md:pl-0">
+                            <div class="bg-dark p-6 rounded-xl card-glow">
+                                <h3 class="font-bold text-lg">Senior Software Engineer, Team Lead</h3>
+                                <p class="text-secondary text-sm mb-3">NTU Institute for Media Innovations</p>
+                                <ul class="text-gray-400 text-sm space-y-2">
+                                    <li>• Launched C++ Image Segmentation & Unity crowd simulation apps</li>
+                                    <li>• Created social media geo-targeted ad platform</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="absolute left-0 md:left-1/2 transform -translate-x-1/2 w-4 h-4 bg-secondary rounded-full border-4 border-darker"></div>
+                        <div class="md:w-1/2 md:pl-12 mb-4 md:mb-0">
+                            <span class="text-secondary font-mono text-sm">Jan 2014 - Dec 2015</span>
+                        </div>
+                    </div>
+
+                    <!-- Item 5 -->
+                    <div class="relative flex flex-col md:flex-row md:items-center">
+                        <div class="md:w-1/2 md:pr-12 md:text-right mb-4 md:mb-0">
+                            <span class="text-primary font-mono text-sm">Feb 2010 - Dec 2013</span>
+                        </div>
+                        <div class="absolute left-0 md:left-1/2 transform -translate-x-1/2 w-4 h-4 bg-primary rounded-full border-4 border-darker"></div>
+                        <div class="md:w-1/2 md:pl-12 pl-8">
+                            <div class="bg-dark p-6 rounded-xl card-glow">
+                                <h3 class="font-bold text-lg">Research Engineer, Team Leader</h3>
+                                <p class="text-primary text-sm mb-3">A*Star</p>
+                                <ul class="text-gray-400 text-sm space-y-2">
+                                    <li>• Developed BrainCAD (3D Brain Atlas mapping software)</li>
+                                    <li>• Built Hospital Emergency Teleradiology System for NNI</li>
+                                    <li>• Demoed at HIMSS Asia Pacific 2013</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="py-24 px-6 bg-dark/50">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center"><span class="gradient-text">Education</span></h2>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-darker p-6 rounded-xl card-glow">
+                    <div class="flex items-start gap-4">
+                        <div class="bg-primary/10 p-3 rounded-lg">
+                            <i class="fa-solid fa-graduation-cap text-primary text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold">M.Tech in Software Engineering</h3>
+                            <p class="text-primary text-sm">National University of Singapore</p>
+                            <p class="text-gray-500 text-sm">2010 - 2012</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-darker p-6 rounded-xl card-glow">
+                    <div class="flex items-start gap-4">
+                        <div class="bg-secondary/10 p-3 rounded-lg">
+                            <i class="fa-solid fa-graduation-cap text-secondary text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold">B.A.Sc in Computer Engineering</h3>
+                            <p class="text-secondary text-sm">Nanyang Technological University</p>
+                            <p class="text-gray-500 text-sm">1998 - 2001</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-6">Let's <span class="gradient-text">Connect</span></h2>
+            <p class="text-gray-400 mb-12 max-w-xl mx-auto">
+                Interested in AI solutions, computer vision projects, or just want to chat? 
+                Feel free to reach out!
+            </p>
+            <div class="flex justify-center gap-6 flex-wrap">
+                <a href="mailto:s.ramarajulu@gmail.com" class="bg-dark px-8 py-4 rounded-xl card-glow hover:border-primary border border-transparent transition flex items-center gap-3">
+                    <i class="fa-solid fa-envelope text-primary text-xl"></i>
+                    <span>s.ramarajulu@gmail.com</span>
+                </a>
+                <a href="https://www.linkedin.com/in/ramarajulu-srinivasan-46817335" target="_blank" class="bg-dark px-8 py-4 rounded-xl card-glow hover:border-primary border border-transparent transition flex items-center gap-3">
+                    <i class="fa-brands fa-linkedin text-primary text-xl"></i>
+                    <span>LinkedIn</span>
+                </a>
+                <a href="https://x.com/bedok77" target="_blank" class="bg-dark px-8 py-4 rounded-xl card-glow hover:border-primary border border-transparent transition flex items-center gap-3">
+                    <i class="fa-brands fa-x-twitter text-primary text-xl"></i>
+                    <span>@bedok77</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 px-6 border-t border-gray-800">
+        <div class="max-w-6xl mx-auto text-center text-gray-500 text-sm">
+            <p>© 2026 S. Ramarajulu. Built with ☕ and code.</p>
+        </div>
+    </footer>
+
+    <!-- Smooth Scroll -->
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
